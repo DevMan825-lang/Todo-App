@@ -1,0 +1,93 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    position:absolute; 
+    top:50%; 
+    left:50%; 
+    transform: translate(-50%,-50%);
+    background-color: #f0f2f5;
+      font-family: "Iosevka Charon", monospace;
+}
+.main-container{
+    width: 21.40em;
+    height:17.99em; 
+    background-color:#fff;
+    box-shadow: 0 4px 24px rgba(0,0,0,.10); 
+    border-radius: 10px;
+}
+.main-container::-webkit-scrollbar{
+    display:none;
+}
+form{
+    padding-top:28px;
+}
+h2{
+    font-size:32px;
+    text-align: center;
+    margin-bottom: 4px;
+}
+#paragraph-1{
+    text-align:center; 
+    font-size:15px; 
+    margin-bottom:20px;
+}
+input[type="text"]{
+    width:200px; 
+    height:34px; 
+    border:1.5px solid #ddd; 
+    background:transparent; 
+    margin-left:40px;
+    border-radius: 4px;
+    padding: 4px; 
+}
+input[type="text"]:focus{
+    outline:none;
+}
+#addBtn{
+    width:60px; 
+    height:34px; 
+    background-color: cornflowerblue;
+    color:#fff; 
+    border-radius: 4px;
+    border:none;
+    transition: box-shadow .8s ease-in-out;
+    cursor: pointer;
+}
+#addBtn:hover{ 
+    box-shadow: 4px 4px #000;
+}
+.my-to-do-container{
+    position:absolute;
+    left: 12%;
+    top:60%;
+    width:80%;
+}
+li{
+    list-style-type: none;
+    font-size: 20px;
+    margin-left:20px;
+}
+.deleteBtn{
+    width:50px; 
+    margin-left:180px;
+    height:28px;
+    font-size:20px;
+    border:none; 
+    background:transparent;
+    position:fixed;
+    color:red;
+    cursor:pointer;
+}
+.myDivs{
+        border-bottom:1.5px solid #ddd;
+        overflow: hidden;
+        margin-bottom:12px;
+        width:100%;
+        display: flex;
+        flex-direction: row;
+        gap:10px;
+        padding:4px;
+}
